@@ -4,7 +4,7 @@ Tags: woocommerce, coupons, coupon analytics, profit margin, coupon report
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.10.0
+Stable tag: 0.10.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -149,6 +149,9 @@ No coupon, order, customer or revenue data. Every figure this plugin reports is 
 4. Settings: which cost-of-goods system to read, and whether uninstalling should take the data with it.
 
 == Changelog ==
+
+= 0.10.1 =
+* The "More plugins" tab now loads its styles through WordPress instead of printing them into the page. Nothing changes in how it looks or what it does.
 
 = 0.10.0 =
 * New: a "More plugins" tab on the settings screen, listing the author's other plugins. It reaches davefx.com only when you open it, at most once a week, and sends nothing about your site or its users; "External services" below says exactly what that request carries. There are no new menus, banners or notices, and the settings themselves are unchanged.
