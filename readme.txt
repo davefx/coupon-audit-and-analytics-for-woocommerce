@@ -4,7 +4,7 @@ Tags: woocommerce, coupons, coupon analytics, profit margin, coupon report
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.10.1
+Stable tag: 0.10.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -65,7 +65,7 @@ It is not a licence key that switches on something already sitting here. The pai
 
 It does not track your shoppers, and it does not need an account to work. Your coupons, orders and customers never leave your server: every figure on every screen is computed from your own database, on your own machine.
 
-The plugin itself does talk to two outside services. It checks for updates, and it asks — once, and it takes no for an answer — whether you are willing to send diagnostics about the site. And the "More plugins" tab of its settings screen fetches a list of the author's other plugins when you open it. "External services" below says exactly what each covers.
+The plugin itself does talk to one outside service. It checks for updates, and it asks — once, and it takes no for an answer — whether you are willing to send diagnostics about the site. "External services" below says exactly what it covers.
 
 == Installation ==
 
@@ -111,7 +111,7 @@ It does not run on the storefront at all. Aggregation happens in the background 
 
 Your shop's data, no — not a coupon, not an order, not a customer. Everything the plugin reports is worked out on your own server and stays there.
 
-The plugin contacts Freemius to check for updates and to license the paid version. It also asks whether you are willing to send diagnostics about the site itself, such as its address and the version of WordPress it runs. It asks before sending anything, you can say no, and saying no changes nothing about how the plugin works. The "More plugins" tab of the settings screen also downloads a list of the author's other plugins from davefx.com, sending nothing about your site. "External services" below lists every field.
+The plugin contacts Freemius to check for updates and to license the paid version. It also asks whether you are willing to send diagnostics about the site itself, such as its address and the version of WordPress it runs. It asks before sending anything, you can say no, and saying no changes nothing about how the plugin works. "External services" below lists every field.
 
 == External services ==
 
@@ -133,9 +133,9 @@ If you opt in, Freemius receives:
 
 Separately from the opt-in, the plugin contacts freemius.com to check for plugin updates and, where the paid version is installed, to validate its licence key.
 
-= davefx.com: the "More plugins" tab =
+= The "More plugins" tab =
 
-The "More plugins" tab of the settings page downloads the list of the author's other plugins from davefx.com (https://davefx.com/plugins.json) when an administrator opens it, at most once a week. Nothing about the site or its users is sent, not even its URL: the request identifies itself only as DFX-Plugin-Showcase and its version. As with any web request, davefx.com's server receives the IP address of the server making it. Until the tab is opened, no request is made. Privacy policy: https://davefx.com/en/privacy-policy/
+The "More plugins" tab of the settings screen lists the author's other plugins from a list included in this plugin; nothing is downloaded. When an administrator opens it, the browser shows those plugins' icons from WordPress.org (ps.w.org), as WordPress's own plugin installer does.
 
 = What is never sent =
 
@@ -149,6 +149,9 @@ No coupon, order, customer or revenue data. Every figure this plugin reports is 
 4. Settings: which cost-of-goods system to read, and whether uninstalling should take the data with it.
 
 == Changelog ==
+
+= 0.10.2 =
+* The "More plugins" tab no longer downloads anything. It lists the author's other plugins from a list that comes with the plugin, so opening it contacts no outside server, and the copy of the list that earlier versions downloaded is deleted.
 
 = 0.10.1 =
 * The "More plugins" tab now loads its styles through WordPress instead of printing them into the page. Nothing changes in how it looks or what it does.
