@@ -4,7 +4,7 @@ Tags: woocommerce, coupons, coupon analytics, profit margin, coupon report
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.10.2
+Stable tag: 0.10.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -149,6 +149,9 @@ No coupon, order, customer or revenue data. Every figure this plugin reports is 
 4. Settings: which cost-of-goods system to read, and whether uninstalling should take the data with it.
 
 == Changelog ==
+
+= 0.10.3 =
+* The audit's findings no longer run off the edge of the table on a laptop screen. Their labels wrap, and the column is a little wider.
 
 = 0.10.2 =
 * The "More plugins" tab no longer downloads anything. It lists the author's other plugins from a list that comes with the plugin, so opening it contacts no outside server, and the copy of the list that earlier versions downloaded is deleted.

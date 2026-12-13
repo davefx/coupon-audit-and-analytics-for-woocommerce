@@ -78,8 +78,18 @@
 	font-size: 12px;
 	line-height: 1.6;
 	margin: 1px 2px 1px 0;
+	max-width: 100%;
 	padding: 0 10px;
-	white-space: nowrap;
+}
+
+/*
+ * Findings is the last column and the one the screen exists for. The table
+ * shares its width out equally, so without a larger share, and with labels that
+ * refused to wrap, "Overlaps 26 coupons (medium)" ran past the table's edge and
+ * was cut off on an ordinary laptop screen.
+ */
+.wp-list-table .column-findings {
+	width: 16%;
 }
 
 .dfxcaaw-finding-none {
